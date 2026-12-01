@@ -1,22 +1,22 @@
 {
   "schema": "argus_brief_publication/1.0",
-  "session": "2026-11-27",
-  "data_commit": "1542cd95ef1dad47f40dc47aa053fc854db37170",
+  "session": "2026-11-30",
+  "data_commit": "618bbd4dc3c13135ddb7fd55dc2c07eaaf94d2b7",
   "data_hashes": {
-    "argus_data.csv": "1a26077142bd3684392a896f0d99845958dcefe3ee88eba166991847397e7977",
-    "argus_data_daily.csv": "bfdc7eb7fffd0cff29c3c58ae008a0621c1cc3d333a2cdcfc748792b7b675d47",
-    "argus_data_weekly.csv": "2532e63d6a793fc93b5f6ca40b10d7b4540d7d098f84e7067f4db0b6d572f82b",
-    "argus_data_monthly.csv": "2447c0e375d6210289b5fad1c20535faa6565c9a7a8761b984b1b9b3f17d1b71",
-    "latest.json": "2ecb9085567cde07fd7e3335cad481f571e00b387b3ae8f9fe3177f8be2f8b2d"
+    "argus_data.csv": "8ee81efb51cec4ce265ff570fe41ec04d845b80f4f3c620324bcdf5a95558cf4",
+    "argus_data_daily.csv": "54741afeb174b5ed653c24d1df0a3104c2b583b3e657902c2f8ab9840018e0cb",
+    "argus_data_weekly.csv": "2db2e7d2e0c55e2af5831789809618a62927168a26bb2ef4f95b18f7bdaf8629",
+    "argus_data_monthly.csv": "eb14734cb9cda32ebf755a6f95ff9a14cd7d974989ed26e3a4c0981020a72689",
+    "latest.json": "fab234c507b2eabe0ed478b81963f213d6f57360854df7ac5800822623e2642b"
   },
-  "html_sha256": "d2e3baba6dd8ac2630235cb933fb9a629c14f56edad3071971f8e8722d21456e",
-  "html_commit": "67f7a0f6598a0cce77191266a416409a3a017e75",
+  "html_sha256": "0effb36ab3600cd2adb2d780e6356e37748b2264f365dd861c8fd3b4c2354a5a",
+  "html_commit": "f35f7ab41589c73220f2d9e0390ec14fda9ca65c",
   "maq_outcome": "success",
   "auxiliary": {
-    "ORACLE_SHADOW_OUTCOME": "failure",
-    "DIVERGENCE_CAUSAL_OUTCOME": "failure",
+    "ORACLE_SHADOW_OUTCOME": "success",
+    "DIVERGENCE_CAUSAL_OUTCOME": "success",
     "SCOREBOARD_CAUSAL_OUTCOME": "success"
   },
-  "run_id": "46109914608",
-  "verified_utc": "2026-11-28T05:02:39.338095+00:00"
+  "run_id": "46643975679",
+  "verified_utc": "2026-12-01T12:21:45.258463+00:00"
 }
