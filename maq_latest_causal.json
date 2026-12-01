@@ -1,8 +1,8 @@
 {
- "date": "2026-11-27",
- "queue": 7,
- "grade": "3+",
- "base_f63": 5.94,
+ "date": "2026-11-30",
+ "queue": 1,
+ "grade": "1",
+ "base_f63": 2.79,
  "base_f63_source": "LEGACY_RESEARCH_NOT_CAUSAL_VALIDATION",
  "schema_version": "maq_causal/1.0",
  "schema": "maq_causal/1.0",
@@ -21,80 +21,48 @@
    "BROKER_HOLDINGS_NOT_VERIFIED"
   ],
   "missing_inputs": [],
-  "input_date": "2026-11-27",
-  "engine_date": "2026-11-27",
+  "input_date": "2026-11-30",
+  "engine_date": "2026-11-30",
   "freshness_calendar": "XNYS_EXACT_LAST_COMPLETED_SESSION",
   "execution_scope": "SIMULATION_NOT_BROKER_ORDERS"
  },
  "target_weights": {
-  "GLD": 0.49536170401694757,
-  "SLV": 0.1990747588802677,
-  "ITA": 0.18365032047452787,
-  "XLU": 0.021913216628256908
+  "XLE": 0.5105026451542264,
+  "ITA": 0.024517130205529286,
+  "IWM": 0.017615102570991043,
+  "PAVE": 0.20866164139392002,
+  "XLU": 0.23870348067533328
  },
  "simulated_held": [
-  "GLD",
   "ITA",
-  "SLV",
+  "IWM",
+  "PAVE",
+  "XLE",
   "XLU"
  ],
  "strong": [
   {
-   "ticker": "PAVE",
-   "score": 13.6,
-   "ratio": 3.4
-  },
-  {
-   "ticker": "XLE",
-   "score": 7.9,
-   "ratio": 3.16
-  },
-  {
    "ticker": "SMH",
-   "score": 7.9,
-   "ratio": 2.63
-  },
-  {
-   "ticker": "COPX",
-   "score": 12.7,
-   "ratio": 2.54
-  },
-  {
-   "ticker": "CIBR",
-   "score": 7.4,
-   "ratio": 2.47
-  },
-  {
-   "ticker": "VEA",
-   "score": 4.0,
-   "ratio": 1.6
-  },
-  {
-   "ticker": "IWM",
-   "score": 6.9,
-   "ratio": 1.53
+   "score": 5.3,
+   "ratio": 1.77
   }
  ],
- "super": [
-  "COPX",
-  "SMH",
-  "PAVE",
-  "CIBR",
-  "XLE"
- ],
+ "super": [],
  "held": [
-  "GLD",
   "ITA",
-  "SLV",
+  "IWM",
+  "PAVE",
+  "XLE",
   "XLU"
  ],
- "slots_full": false,
- "eff_slots": 4.0,
+ "slots_full": true,
+ "eff_slots": 5.0,
  "pos_src": "causal_engine_target",
  "repro_held": [
-  "GLD",
   "ITA",
-  "SLV",
+  "IWM",
+  "PAVE",
+  "XLE",
   "XLU"
  ],
  "engine": "PRIMA2_v0.5.45-SHORT_HOLD_CAUSAL-CANDIDATE",
@@ -102,5 +70,5 @@
  "mode": "live",
  "observation_only": true,
  "capital_permission": false,
- "generated_utc": "2026-11-28T05:00:23+00:00"
+ "generated_utc": "2026-12-01T12:17:54+00:00"
 }
