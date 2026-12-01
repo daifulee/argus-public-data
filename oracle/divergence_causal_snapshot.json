@@ -1,36 +1,37 @@
 {
   "schema_version": "causal_divergence/1.0",
-  "as_of": "2026-11-25",
+  "as_of": "2026-11-30",
   "current": {
-    "prima": "GLD+SLV+ITA+XLU",
-    "oracle": "SGOV+GLD+NLR+COPX+XLU+PAVE+ITA+XLE",
-    "common": "GLD+ITA+XLU",
-    "prima_only": "SLV",
-    "oracle_only": "COPX+NLR+PAVE+SGOV+XLE",
-    "jaccard": 0.333,
-    "material": true
+    "prima": "XLE+XLU+PAVE+ITA+IWM",
+    "oracle": "NLR+GLD+COPX+XLU+SGOV+PAVE+ITA+XLE",
+    "common": "ITA+PAVE+XLE+XLU",
+    "prima_only": "IWM",
+    "oracle_only": "COPX+GLD+NLR+SGOV",
+    "jaccard": 0.444,
+    "material": false
   },
   "prima_target_weights": {
-    "GLD": 0.49536170401694757,
-    "SLV": 0.1990747588802677,
-    "ITA": 0.18365032047452787,
-    "XLU": 0.021913216628256908
+    "XLE": 0.5105026451542264,
+    "ITA": 0.024517130205529286,
+    "IWM": 0.017615102570991043,
+    "PAVE": 0.20866164139392002,
+    "XLU": 0.23870348067533328
   },
-  "prima_cash_weight": 0.09999999999999998,
+  "prima_cash_weight": 0.0,
   "oracle_weights": {
-    "SGOV": 0.3999600039996,
-    "GLD": 0.2999700029997,
-    "NLR": 0.09399060093990601,
-    "COPX": 0.0746925307469253,
-    "XLU": 0.0688931106889311,
-    "PAVE": 0.0450954904509549,
-    "ITA": 0.011298870112988699,
-    "XLE": 0.0060993900609939014
+    "NLR": 0.25,
+    "GLD": 0.2,
+    "COPX": 0.1366,
+    "XLU": 0.1241,
+    "SGOV": 0.10030000000000001,
+    "PAVE": 0.0992,
+    "ITA": 0.0453,
+    "XLE": 0.044500000000000005
   },
-  "oracle_cash_weight": 1.1102230246251565e-16,
+  "oracle_cash_weight": 0.0,
   "prima_src": "causal_engine_target",
   "prima_engine": "PRIMA2_v0_5_45_CROWN110_CAUSAL_GUARD.py",
-  "oracle_date": "2026-11-25",
+  "oracle_date": "2026-11-30",
   "oracle_src": "shadow_json",
   "readiness": {
     "data_fresh": true,
@@ -43,8 +44,8 @@
       "BROKER_HOLDINGS_NOT_VERIFIED"
     ],
     "missing_inputs": [],
-    "input_date": "2026-11-25",
-    "engine_date": "2026-11-25",
+    "input_date": "2026-11-30",
+    "engine_date": "2026-11-30",
     "freshness_calendar": "XNYS_EXACT_LAST_COMPLETED_SESSION",
     "execution_scope": "SIMULATION_NOT_BROKER_ORDERS"
   },
@@ -55,5 +56,5 @@
     "count": 0,
     "policy": "read_only"
   },
-  "logged_utc": "2026-11-27T05:32:31.291555+00:00"
+  "logged_utc": "2026-12-01T12:16:52.988156+00:00"
 }
