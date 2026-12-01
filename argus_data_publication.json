@@ -1,16 +1,16 @@
 {
   "schema": "argus_data_publication/1.0",
-  "session": "2026-11-27",
+  "session": "2026-11-30",
   "files_sha256": {
-    "argus_data.csv": "1a26077142bd3684392a896f0d99845958dcefe3ee88eba166991847397e7977",
-    "argus_data_daily.csv": "bfdc7eb7fffd0cff29c3c58ae008a0621c1cc3d333a2cdcfc748792b7b675d47",
-    "argus_data_weekly.csv": "2532e63d6a793fc93b5f6ca40b10d7b4540d7d098f84e7067f4db0b6d572f82b",
-    "argus_data_monthly.csv": "2447c0e375d6210289b5fad1c20535faa6565c9a7a8761b984b1b9b3f17d1b71",
-    "latest.json": "2ecb9085567cde07fd7e3335cad481f571e00b387b3ae8f9fe3177f8be2f8b2d"
+    "argus_data.csv": "1fa61f05648b7702fbec2b3f28af458a750fdf78136fbaa69fbdeacb85d69b6c",
+    "argus_data_daily.csv": "e56f882626bb3d3b2d41875870ec7b9e2cccc1a7a31c2e9f97ade6a9d0c9de58",
+    "argus_data_weekly.csv": "cc620b2ee26f93c84f4435df3a9f083a9af29c4e5a4970a2ee5717b262861980",
+    "argus_data_monthly.csv": "72e3214560ebe8af462a6cf25ad6c69ca1ebff41007a12b1e7642bf1d9e1b242",
+    "latest.json": "4c8a54db9974f6d5aa7cedd3e70ce589efb1ae909051e8a69481f5538adf900c"
   },
-  "run_id": "46108862758",
-  "source_revision": "f60670ba942fccccf14b9335e18a807952609e97",
-  "verified_utc": "2026-11-28T04:44:18.833120+00:00",
+  "run_id": "46573689285",
+  "source_revision": "4e295bf7ff8c462024534a191c43ca749ced68dd",
+  "verified_utc": "2026-12-01T04:10:07.933014+00:00",
   "required_close_tickers": [
     "GLD",
     "SLV",
