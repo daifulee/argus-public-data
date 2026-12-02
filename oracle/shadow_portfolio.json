@@ -1797,5 +1797,23 @@
     "logged_utc": "2026-12-01T12:15:52Z",
     "valid": true,
     "weight_encoding": "unrounded_fraction_v1"
+  },
+  {
+    "date": "2026-12-01",
+    "weights": {
+      "NLR": 0.2217221722172217,
+      "GLD": 0.20002000200019998,
+      "COPX": 0.1787178717871787,
+      "XLU": 0.14471447144714472,
+      "PAVE": 0.1258125812581258,
+      "SGOV": 0.10001000100009999,
+      "ITA": 0.0188018801880188,
+      "CIBR": 0.0102010201020102
+    },
+    "source": "oracle_autopilot_v1.0.6",
+    "n_pos": 8,
+    "logged_utc": "2026-12-02T18:10:13Z",
+    "valid": true,
+    "weight_encoding": "unrounded_fraction_v1"
   }
 ]
