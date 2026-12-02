@@ -1,9 +1,9 @@
 {
   "schema": "causal_target_diff/1.0",
-  "previous_date": "2026-11-27",
+  "previous_date": "2026-11-30",
   "comparable": true,
-  "date": "2026-11-30",
-  "changed": true,
+  "date": "2026-12-01",
+  "changed": false,
   "actionable": false,
   "src": "causal_engine_target",
   "positions": {
@@ -15,63 +15,20 @@
   },
   "target_cash_weight": 0.0,
   "simulated_positions": {
-    "XLE": 0.5077879870204028,
-    "ITA": 0.02411442160866237,
-    "IWM": 0.016892465502878526,
-    "PAVE": 0.2034798194910413,
-    "XLU": 0.23512417460988586
+    "XLE": 0.507640363903299,
+    "ITA": 0.024088900001621324,
+    "IWM": 0.016771552332584073,
+    "PAVE": 0.20554306904810163,
+    "XLU": 0.2335706047928956
   },
-  "simulated_cash_weight": 0.012601131767129087,
-  "observations": [
-    {
-      "ticker": "GLD",
-      "previous_target": 0.4954,
-      "target": 0,
-      "delta": -0.4954
-    },
-    {
-      "ticker": "ITA",
-      "previous_target": 0.1837,
-      "target": 0.024517130205529286,
-      "delta": -0.15918286979447072
-    },
-    {
-      "ticker": "IWM",
-      "previous_target": 0,
-      "target": 0.017615102570991043,
-      "delta": 0.017615102570991043
-    },
-    {
-      "ticker": "PAVE",
-      "previous_target": 0,
-      "target": 0.20866164139392002,
-      "delta": 0.20866164139392002
-    },
-    {
-      "ticker": "SLV",
-      "previous_target": 0.1991,
-      "target": 0,
-      "delta": -0.1991
-    },
-    {
-      "ticker": "XLE",
-      "previous_target": 0,
-      "target": 0.5105026451542264,
-      "delta": 0.5105026451542264
-    },
-    {
-      "ticker": "XLU",
-      "previous_target": 0.0219,
-      "target": 0.23870348067533328,
-      "delta": 0.21680348067533328
-    }
-  ],
+  "simulated_cash_weight": 0.012385509921498358,
+  "observations": [],
   "entered": [],
   "exited": [],
   "reweighted": [],
   "actions": "",
   "simulated_actions": [],
-  "change_reason": "엔진 목표 변경 관측",
+  "change_reason": "목표 변화 없음",
   "engine": "PRIMA2_v0_5_45_CROWN110_CAUSAL_GUARD.py",
-  "generated_utc": "2026-12-01T12:15:51.003682+00:00"
+  "generated_utc": "2026-12-02T18:10:12.084286+00:00"
 }
