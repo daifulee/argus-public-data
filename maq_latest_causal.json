@@ -1,8 +1,8 @@
 {
- "date": "2026-12-01",
- "queue": 0,
- "grade": "0",
- "base_f63": -0.23,
+ "date": "2026-12-03",
+ "queue": 1,
+ "grade": "1",
+ "base_f63": 2.79,
  "base_f63_source": "LEGACY_RESEARCH_NOT_CAUSAL_VALIDATION",
  "schema_version": "maq_causal/1.0",
  "schema": "maq_causal/1.0",
@@ -21,8 +21,8 @@
    "BROKER_HOLDINGS_NOT_VERIFIED"
   ],
   "missing_inputs": [],
-  "input_date": "2026-12-01",
-  "engine_date": "2026-12-01",
+  "input_date": "2026-12-03",
+  "engine_date": "2026-12-03",
   "freshness_calendar": "XNYS_EXACT_LAST_COMPLETED_SESSION",
   "execution_scope": "SIMULATION_NOT_BROKER_ORDERS"
  },
@@ -40,7 +40,13 @@
   "XLE",
   "XLU"
  ],
- "strong": [],
+ "strong": [
+  {
+   "ticker": "SMH",
+   "score": 5.3,
+   "ratio": 1.77
+  }
+ ],
  "super": [],
  "held": [
   "ITA",
@@ -64,5 +70,5 @@
  "mode": "live",
  "observation_only": true,
  "capital_permission": false,
- "generated_utc": "2026-12-02T18:35:13+00:00"
+ "generated_utc": "2026-12-03T22:22:57+00:00"
 }
