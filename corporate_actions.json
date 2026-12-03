@@ -69,34 +69,16 @@
     }
   ],
   "last_run": {
-    "run_utc": "2026-12-03T21:34:44+00:00",
+    "run_utc": "2026-12-03T22:06:30+00:00",
     "fetcher_ver": "v3.9.23",
-    "queried": [
-      {
-        "ticker": "PDBC",
-        "source": "yfinance_splits",
-        "events": [],
-        "errors": []
-      }
-    ],
+    "queried": [],
     "confirmed": [],
     "unconfirmed": [],
     "applied": [],
     "touched_files": [],
     "warnings": [],
     "price_breaks": [],
-    "status": "clean",
-    "large_moves": [
-      {
-        "ticker": "PDBC",
-        "date": "2026-12-03",
-        "ratio": 0.745404,
-        "source": "yfinance_splits",
-        "source_events": [],
-        "errors": [],
-        "split_like": false
-      }
-    ]
+    "status": "clean"
   },
   "checked": [
     {
@@ -116,5 +98,5 @@
       "checked_utc": "2026-12-03T21:34:44+00:00"
     }
   ],
-  "updated_utc": "2026-12-03T21:34:44+00:00"
+  "updated_utc": "2026-12-03T22:06:30+00:00"
 }
