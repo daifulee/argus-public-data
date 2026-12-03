@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-30",
-  "run_at": "2026-12-02T17:05:48.119354",
+  "date": "2026-12-02",
+  "run_at": "2026-12-03T21:14:43.240452",
   "version": "1.0.6",
   "regime": {
     "regime": "EXPANSION",
@@ -21,8 +21,7 @@
     },
     "confidence": "MEDIUM",
     "trigger_fired": [
-      "🌊TIDE=EXPANSION / 🔥INFERNO=STABLE / DFII10=2.73%",
-      "레짐 그래디언트 38 (시장 경계감, 레짐 유지)"
+      "🌊TIDE=EXPANSION / 🔥INFERNO=STABLE / DFII10=2.78%"
     ],
     "gradient_adj_note": "시장 변동성 상승. SGOV 15%로 소폭 확대. 공격군 65%.",
     "allocation_final": {
@@ -30,37 +29,41 @@
       "GLD": 20,
       "attack_core": 70
     },
-    "briefing_line": "🟢 확장기 (EXPANSION) | 달러RP 10% · GLD 20% · 공격 70% | 그래디언트 38/100\n  발동 근거: 🌊TIDE=EXPANSION / 🔥INFERNO=STABLE / DFII10=2.73% / 레짐 그래디언트 38 (시장 경계감, 레짐 유지)\n  그래디언트 조정: 시장 변동성 상승. SGOV 15%로 소폭 확대. 공격군 65%."
+    "briefing_line": "🟢 확장기 (EXPANSION) | 달러RP 10% · GLD 20% · 공격 70% | 그래디언트 30/100\n  발동 근거: 🌊TIDE=EXPANSION / 🔥INFERNO=STABLE / DFII10=2.78%\n  그래디언트 조정: 시장 변동성 상승. SGOV 15%로 소폭 확대. 공격군 65%."
   },
-  "gradient": 37.9,
+  "gradient": 29.9,
   "conviction": 40.0,
   "integrity": "26/26",
   "smoke": false,
   "allocation": {
-    "SGOV": 10.030000000000001,
-    "GLD": 20.0,
-    "NLR": 25.0,
-    "COPX": 13.66,
-    "XLU": 12.41,
-    "PAVE": 9.92,
-    "ITA": 4.53,
-    "XLE": 4.45
+    "SGOV": 9.99900009999,
+    "GLD": 19.99800019998,
+    "NLR": 21.267873212678733,
+    "COPX": 17.8982101789821,
+    "XLU": 16.778322167783223,
+    "PAVE": 11.608839116088392,
+    "ITA": 1.4898510148985105,
+    "CIBR": 0.9599040095990401
   },
   "top_picks": [
     [
       "GLD",
-      0.25
+      0.23
     ],
     [
       "NLR",
-      0.21
+      0.18
     ],
     [
       "COPX",
-      0.11
+      0.15
     ],
     [
       "XLU",
+      0.14
+    ],
+    [
+      "PAVE",
       0.1
     ]
   ]
