@@ -1,5 +1,5 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "queue": 1,
  "grade": "1",
  "base_f63": 2.79,
@@ -21,8 +21,8 @@
    "BROKER_HOLDINGS_NOT_VERIFIED"
   ],
   "missing_inputs": [],
-  "input_date": "2026-12-03",
-  "engine_date": "2026-12-03",
+  "input_date": "2026-12-04",
+  "engine_date": "2026-12-04",
   "freshness_calendar": "XNYS_EXACT_LAST_COMPLETED_SESSION",
   "execution_scope": "SIMULATION_NOT_BROKER_ORDERS"
  },
@@ -70,5 +70,5 @@
  "mode": "live",
  "observation_only": true,
  "capital_permission": false,
- "generated_utc": "2026-12-04T11:44:30+00:00"
+ "generated_utc": "2026-12-05T04:46:54+00:00"
 }
