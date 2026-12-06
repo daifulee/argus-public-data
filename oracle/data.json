@@ -1,50 +1,49 @@
 {
-  "date": "2026-12-03",
-  "run_at": "2026-12-05T03:12:00.635160",
+  "date": "2026-12-04",
+  "run_at": "2026-12-06T02:51:11.448315",
   "version": "1.0.6",
   "regime": {
-    "regime": "EXPANSION",
-    "label": "🟢 확장기 (EXPANSION)",
+    "regime": "SLOWDOWN",
+    "label": "🔴 침체 경계 (SLOWDOWN)",
     "preset": {
-      "label": "🟢 확장기 (EXPANSION)",
+      "label": "🔴 침체 경계 (SLOWDOWN)",
       "allocation": {
-        "SGOV": 10,
-        "GLD": 20,
-        "attack_core": 70
+        "SGOV": 40,
+        "GLD": 30,
+        "attack_core": 30
       },
       "gradient_adj": {
-        "comment": "그래디언트는 보조신호. TIDE=EXPANSION 유지 중 미세조정만.",
-        "g_0_25": "프리셋 기준. SGOV 10% 유지.",
-        "g_25_50": "시장 변동성 상승. SGOV 15%로 소폭 확대. 공격군 65%.",
-        "g_50_plus": "TIDE 재확인 필수. 그래디언트 단독으로 레짐 전환 불가."
+        "comment": "그래디언트 방향성 주시. 상승 추세 시 RECESSION 준비.",
+        "g_35_50": "프리셋 기준 (SGOV 40%)",
+        "g_50_65": "SGOV 50%. 공격군 20%. RECESSION 전환 임박.",
+        "g_65_plus": "TIDE 확인 후 RECESSION 전환 검토."
       }
     },
     "confidence": "MEDIUM",
     "trigger_fired": [
-      "🌊TIDE=EXPANSION / 🔥INFERNO=STABLE / DFII10=2.88%",
-      "레짐 그래디언트 31 (시장 경계감, 레짐 유지)"
+      "🌊TIDE=SLOWDOWN + 🔥INFERNO=STABLE"
     ],
-    "gradient_adj_note": "시장 변동성 상승. SGOV 15%로 소폭 확대. 공격군 65%.",
+    "gradient_adj_note": "그래디언트 방향성 주시. 상승 추세 시 RECESSION 준비.",
     "allocation_final": {
-      "SGOV": 10,
-      "GLD": 20,
-      "attack_core": 70
+      "SGOV": 40,
+      "GLD": 30,
+      "attack_core": 30
     },
-    "briefing_line": "🟢 확장기 (EXPANSION) | 달러RP 10% · GLD 20% · 공격 70% | 그래디언트 31/100\n  발동 근거: 🌊TIDE=EXPANSION / 🔥INFERNO=STABLE / DFII10=2.88% / 레짐 그래디언트 31 (시장 경계감, 레짐 유지)\n  그래디언트 조정: 시장 변동성 상승. SGOV 15%로 소폭 확대. 공격군 65%."
+    "briefing_line": "🔴 침체 경계 (SLOWDOWN) | 달러RP 40% · GLD 30% · 공격 30% | 그래디언트 34/100\n  발동 근거: 🌊TIDE=SLOWDOWN + 🔥INFERNO=STABLE\n  그래디언트 조정: 그래디언트 방향성 주시. 상승 추세 시 RECESSION 준비."
   },
-  "gradient": 31.1,
-  "conviction": 38.0,
+  "gradient": 34.2,
+  "conviction": 43.0,
   "integrity": "26/26",
   "smoke": false,
   "allocation": {
-    "SGOV": 10.0,
-    "GLD": 20.0,
-    "NLR": 21.099999999999998,
-    "COPX": 17.929999999999996,
-    "XLU": 16.729999999999997,
-    "PAVE": 11.719999999999999,
-    "ITA": 1.3999999999999997,
-    "CIBR": 1.1199999999999999
+    "SGOV": 40.0,
+    "GLD": 30.0,
+    "NLR": 9.01,
+    "COPX": 7.7,
+    "XLU": 7.19,
+    "PAVE": 5.06,
+    "ITA": 0.55,
+    "CIBR": 0.49
   },
   "top_picks": [
     [
