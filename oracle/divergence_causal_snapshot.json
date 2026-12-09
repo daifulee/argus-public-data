@@ -1,6 +1,6 @@
 {
   "schema_version": "causal_divergence/1.0",
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "current": {
     "prima": "XLE+XLU+PAVE+ITA+IWM",
     "oracle": "SGOV+GLD+NLR+COPX+XLU+PAVE+CIBR+ITA",
@@ -19,19 +19,19 @@
   },
   "prima_cash_weight": 0.0,
   "oracle_weights": {
-    "SGOV": 0.3999600039996,
-    "GLD": 0.2999700029997,
-    "NLR": 0.0900909909009099,
-    "COPX": 0.07689231076892311,
-    "XLU": 0.0712928707129287,
-    "PAVE": 0.050294970502949704,
-    "CIBR": 0.0060993900609939014,
-    "ITA": 0.0053994600539946005
+    "SGOV": 0.4000400040004001,
+    "GLD": 0.3000300030003,
+    "NLR": 0.09060906090609062,
+    "COPX": 0.07630763076307631,
+    "XLU": 0.07180718071807181,
+    "PAVE": 0.0501050105010501,
+    "CIBR": 0.005600560056005601,
+    "ITA": 0.005500550055005501
   },
-  "oracle_cash_weight": 1.1102230246251565e-16,
+  "oracle_cash_weight": 0.0,
   "prima_src": "causal_engine_target",
   "prima_engine": "PRIMA2_v0_5_45_CROWN110_CAUSAL_GUARD.py",
-  "oracle_date": "2026-12-07",
+  "oracle_date": "2026-12-08",
   "oracle_src": "shadow_json",
   "readiness": {
     "data_fresh": true,
@@ -44,8 +44,8 @@
       "BROKER_HOLDINGS_NOT_VERIFIED"
     ],
     "missing_inputs": [],
-    "input_date": "2026-12-07",
-    "engine_date": "2026-12-07",
+    "input_date": "2026-12-08",
+    "engine_date": "2026-12-08",
     "freshness_calendar": "XNYS_EXACT_LAST_COMPLETED_SESSION",
     "execution_scope": "SIMULATION_NOT_BROKER_ORDERS"
   },
@@ -56,5 +56,5 @@
     "count": 0,
     "policy": "read_only"
   },
-  "logged_utc": "2026-12-08T08:38:17.395870+00:00"
+  "logged_utc": "2026-12-09T08:00:44.999550+00:00"
 }
