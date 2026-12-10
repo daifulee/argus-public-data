@@ -1,10 +1,6 @@
 {
  "series": [
   {
-   "asof": "2011-10-31",
-   "yoy": -0.015083
-  },
-  {
    "asof": "2011-11-30",
    "yoy": -0.027317
   },
@@ -719,9 +715,13 @@
   {
    "asof": "2026-09-30",
    "yoy": 1.467876
+  },
+  {
+   "asof": "2026-10-31",
+   "yoy": 1.498773
   }
  ],
- "source_url": "https://www.wsts.org/esraCMS/extension/media/f/WST/7849/WSTS-Historical-Billings-Report-Sep_2026.xlsx",
- "source_sha12": "369cde4bf7a9",
- "fetched_utc": "2026-11-10T00:13:04Z"
+ "source_url": "https://www.wsts.org/esraCMS/extension/media/f/WST/7923/WSTS-Historical-Billings-Report-Oct_2026.xlsx",
+ "source_sha12": "adee26d8359c",
+ "fetched_utc": "2026-12-10T08:13:23Z"
 }
