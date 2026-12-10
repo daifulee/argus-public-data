@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-08",
-  "run_at": "2026-12-09T06:15:21.934890",
+  "date": "2026-12-09",
+  "run_at": "2026-12-10T10:03:30.395972",
   "version": "1.0.6",
   "regime": {
     "regime": "SLOWDOWN",
@@ -23,36 +23,36 @@
     "trigger_fired": [
       "🌊TIDE=SLOWDOWN + 🔥INFERNO=STABLE"
     ],
-    "gradient_adj_note": "프리셋 기준 (SGOV 40%)",
+    "gradient_adj_note": "그래디언트 방향성 주시. 상승 추세 시 RECESSION 준비.",
     "allocation_final": {
       "SGOV": 40,
       "GLD": 30,
       "attack_core": 30
     },
-    "briefing_line": "🔴 침체 경계 (SLOWDOWN) | 달러RP 40% · GLD 30% · 공격 30% | 그래디언트 37/100\n  발동 근거: 🌊TIDE=SLOWDOWN + 🔥INFERNO=STABLE\n  그래디언트 조정: 프리셋 기준 (SGOV 40%)"
+    "briefing_line": "🔴 침체 경계 (SLOWDOWN) | 달러RP 40% · GLD 30% · 공격 30% | 그래디언트 33/100\n  발동 근거: 🌊TIDE=SLOWDOWN + 🔥INFERNO=STABLE\n  그래디언트 조정: 그래디언트 방향성 주시. 상승 추세 시 RECESSION 준비."
   },
-  "gradient": 36.9,
+  "gradient": 33.3,
   "conviction": 43.0,
   "integrity": "26/26",
   "smoke": false,
   "allocation": {
-    "SGOV": 39.99600039996002,
-    "GLD": 29.997000299970004,
-    "NLR": 8.819118088191184,
-    "COPX": 7.709229077092293,
-    "XLU": 7.299270072992703,
-    "PAVE": 5.279472052794722,
-    "CIBR": 0.6999300069993002,
-    "ITA": 0.1999800019998001
+    "SGOV": 40.0,
+    "GLD": 29.99999999999999,
+    "NLR": 8.93,
+    "COPX": 7.6599999999999975,
+    "XLU": 7.199999999999998,
+    "PAVE": 5.119999999999998,
+    "CIBR": 0.6599999999999998,
+    "ITA": 0.42999999999999994
   },
   "top_picks": [
     [
       "GLD",
-      0.19
+      0.23
     ],
     [
       "NLR",
-      0.17
+      0.18
     ],
     [
       "COPX",
