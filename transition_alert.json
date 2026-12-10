@@ -1,11 +1,11 @@
 {
   "schema": "transition_alert/2.0",
-  "date": "2026-12-08 00:00:00",
+  "date": "2026-12-09 00:00:00",
   "engine": "PRIMA2_v0_5_45_CROWN110_CAUSAL_GUARD.py",
   "crown": "#110",
   "src": "engine_target_observation",
   "target_src": "causal_engine_target",
-  "ledger_as_of": "2026-12-07",
+  "ledger_as_of": "2026-12-08",
   "prev": {
     "XLE": 0.5105026451542264,
     "ITA": 0.024517130205529286,
@@ -25,7 +25,7 @@
     "XLE": {
       "entry_date": "4955",
       "entry_price": 67.20376013838926,
-      "held_days": 59,
+      "held_days": 60,
       "weight_factor": 1.0,
       "level": "B",
       "score": 3.9,
@@ -34,7 +34,7 @@
     "ITA": {
       "entry_date": "4995",
       "entry_price": 72.3499984741211,
-      "held_days": 20,
+      "held_days": 21,
       "weight_factor": 1.0,
       "level": "C",
       "score": 1.7000000000000002,
@@ -43,7 +43,7 @@
     "IWM": {
       "entry_date": "4995",
       "entry_price": 280.5799865722656,
-      "held_days": 19,
+      "held_days": 20,
       "weight_factor": 1.0,
       "level": "C",
       "score": 2.0999999999999996,
@@ -52,7 +52,7 @@
     "PAVE": {
       "entry_date": "4995",
       "entry_price": 53.27999877929688,
-      "held_days": 19,
+      "held_days": 20,
       "weight_factor": 1.0,
       "level": "A",
       "score": 9.7,
@@ -61,7 +61,7 @@
     "XLU": {
       "entry_date": "4995",
       "entry_price": 43.72999954223633,
-      "held_days": 19,
+      "held_days": 20,
       "weight_factor": 1.0,
       "level": "A",
       "score": 2.7,
@@ -69,19 +69,19 @@
     }
   },
   "simulated_weights": {
-    "XLE": 0.5088600669974173,
-    "ITA": 0.024437198844121148,
-    "IWM": 0.016618189630634064,
-    "PAVE": 0.20274743510413729,
-    "XLU": 0.23482543680432136
+    "XLE": 0.5073443289446424,
+    "ITA": 0.02480516012136451,
+    "IWM": 0.016645631908777485,
+    "PAVE": 0.20523259155344578,
+    "XLU": 0.23352965506026113
   },
   "simulated_positions": {
     "XLE": {
       "entry_date": "2026-09-15",
       "entry_price": 67.20376013838926,
-      "held_days": 59,
-      "strategy_held_days": 59,
-      "actual_held_days": 59,
+      "held_days": 60,
+      "strategy_held_days": 60,
+      "actual_held_days": 60,
       "weight_factor": 1.0,
       "level": "B",
       "score": 3.9,
@@ -92,9 +92,9 @@
     "ITA": {
       "entry_date": "2026-11-10",
       "entry_price": 72.3499984741211,
-      "held_days": 20,
-      "strategy_held_days": 20,
-      "actual_held_days": 19,
+      "held_days": 21,
+      "strategy_held_days": 21,
+      "actual_held_days": 20,
       "weight_factor": 1.0,
       "level": "C",
       "score": 1.7000000000000002,
@@ -105,9 +105,9 @@
     "IWM": {
       "entry_date": "2026-11-10",
       "entry_price": 280.5799865722656,
-      "held_days": 19,
-      "strategy_held_days": 19,
-      "actual_held_days": 19,
+      "held_days": 20,
+      "strategy_held_days": 20,
+      "actual_held_days": 20,
       "weight_factor": 1.0,
       "level": "C",
       "score": 2.0999999999999996,
@@ -118,9 +118,9 @@
     "PAVE": {
       "entry_date": "2026-11-10",
       "entry_price": 53.27999877929688,
-      "held_days": 19,
-      "strategy_held_days": 19,
-      "actual_held_days": 19,
+      "held_days": 20,
+      "strategy_held_days": 20,
+      "actual_held_days": 20,
       "weight_factor": 1.0,
       "level": "A",
       "score": 9.7,
@@ -131,9 +131,9 @@
     "XLU": {
       "entry_date": "2026-11-10",
       "entry_price": 43.72999954223633,
-      "held_days": 19,
-      "strategy_held_days": 19,
-      "actual_held_days": 19,
+      "held_days": 20,
+      "strategy_held_days": 20,
+      "actual_held_days": 20,
       "weight_factor": 1.0,
       "level": "A",
       "score": 2.7,
@@ -146,15 +146,15 @@
   "observations": [],
   "comparison_status": {
     "valid": true,
-    "expected": "2026-12-07",
-    "as_of": "2026-12-07",
+    "expected": "2026-12-08",
+    "as_of": "2026-12-08",
     "error": null
   },
   "previous_cash": 0.0,
-  "source_ledger_as_of": "2026-12-07",
+  "source_ledger_as_of": "2026-12-08",
   "ledger_integrity": {
     "source": "historical_engine_target",
-    "as_of": "2026-12-07",
+    "as_of": "2026-12-08",
     "pending_verification": [],
     "dev_open": [],
     "sessions": 1,
@@ -232,8 +232,8 @@
       "BROKER_HOLDINGS_NOT_VERIFIED"
     ],
     "missing_inputs": [],
-    "input_date": "2026-12-08",
-    "engine_date": "2026-12-08",
+    "input_date": "2026-12-09",
+    "engine_date": "2026-12-09",
     "freshness_calendar": "XNYS_EXACT_LAST_COMPLETED_SESSION",
     "execution_scope": "SIMULATION_NOT_BROKER_ORDERS"
   },
@@ -241,6 +241,6 @@
   "action_block_reason": [
     "실계좌 또는 데이터 실행 근거 미충족"
   ],
-  "generated_at": "2026-12-09T08:02:35",
+  "generated_at": "2026-12-10T11:39:05",
   "note": "엔진 목표 관측 기록. 실행 가능한 실계좌 주문 계획 없음."
 }
