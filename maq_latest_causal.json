@@ -1,8 +1,8 @@
 {
- "date": "2026-12-09",
- "queue": 1,
- "grade": "1",
- "base_f63": 2.79,
+ "date": "2026-12-10",
+ "queue": 4,
+ "grade": "3+",
+ "base_f63": 5.94,
  "base_f63_source": "LEGACY_RESEARCH_NOT_CAUSAL_VALIDATION",
  "schema_version": "maq_causal/1.0",
  "schema": "maq_causal/1.0",
@@ -21,8 +21,8 @@
    "BROKER_HOLDINGS_NOT_VERIFIED"
   ],
   "missing_inputs": [],
-  "input_date": "2026-12-09",
-  "engine_date": "2026-12-09",
+  "input_date": "2026-12-10",
+  "engine_date": "2026-12-10",
   "freshness_calendar": "XNYS_EXACT_LAST_COMPLETED_SESSION",
   "execution_scope": "SIMULATION_NOT_BROKER_ORDERS"
  },
@@ -43,11 +43,30 @@
  "strong": [
   {
    "ticker": "SMH",
-   "score": 5.3,
-   "ratio": 1.77
+   "score": 7.9,
+   "ratio": 2.63
+  },
+  {
+   "ticker": "COPX",
+   "score": 12.7,
+   "ratio": 2.54
+  },
+  {
+   "ticker": "SLV",
+   "score": 6.0,
+   "ratio": 2.0
+  },
+  {
+   "ticker": "VEA",
+   "score": 4.0,
+   "ratio": 1.6
   }
  ],
- "super": [],
+ "super": [
+  "COPX",
+  "SMH",
+  "SLV"
+ ],
  "held": [
   "ITA",
   "IWM",
@@ -70,5 +89,5 @@
  "mode": "live",
  "observation_only": true,
  "capital_permission": false,
- "generated_utc": "2026-12-10T11:38:09+00:00"
+ "generated_utc": "2026-12-11T12:23:13+00:00"
 }
