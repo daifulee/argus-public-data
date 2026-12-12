@@ -31,7 +31,7 @@ date,queue,grade,slots_full,strong,super,spy_close,fwd21_pct,fwd63_pct,pos_src,s
 2026-11-06,0,0,False,,,735.29,-1.49,,causal_engine_target,maq_causal/1.0
 2026-11-09,3,3+,False,XLU:2.7|PAVE:9.7|ITA:4.0,XLU|ITA|PAVE,752.69,-3.71,,causal_engine_target,maq_causal/1.0
 2026-11-10,2,2,False,XLU:2.7|PAVE:9.7,XLU|PAVE,749.92,-6.19,,causal_engine_target,maq_causal/1.0
-2026-11-11,0,0,False,,,759.81,,,causal_engine_target,maq_causal/1.0
+2026-11-11,0,0,False,,,759.81,-7.18,,causal_engine_target,maq_causal/1.0
 2026-11-12,0,0,False,,,757.12,,,causal_engine_target,maq_causal/1.0
 2026-11-13,2,2,False,PAVE:9.7|XLE:3.9,PAVE,754.37,,,causal_engine_target,maq_causal/1.0
 2026-11-16,2,2,False,XLE:10.3|PAVE:13.6,PAVE|XLE,739.95,,,causal_engine_target,maq_causal/1.0
@@ -51,3 +51,4 @@ date,queue,grade,slots_full,strong,super,spy_close,fwd21_pct,fwd63_pct,pos_src,s
 2026-12-08,1,1,True,SMH:5.3,,724.36,,,causal_engine_target,maq_causal/1.0
 2026-12-09,1,1,True,SMH:5.3,,724.75,,,causal_engine_target,maq_causal/1.0
 2026-12-10,4,3+,True,SMH:7.9|COPX:12.7|SLV:6.0|VEA:4.0,COPX|SMH|SLV,703.5,,,causal_engine_target,maq_causal/1.0
+2026-12-11,4,3+,True,SMH:7.9|COPX:12.7|SLV:6.0|VEA:4.0,COPX|SMH|SLV,705.29,,,causal_engine_target,maq_causal/1.0
