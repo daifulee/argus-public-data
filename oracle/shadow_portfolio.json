@@ -1941,5 +1941,22 @@
     "logged_utc": "2026-12-12T12:31:47Z",
     "valid": true,
     "weight_encoding": "unrounded_fraction_v1"
+  },
+  {
+    "date": "2026-12-14",
+    "weights": {
+      "SGOV": 0.4,
+      "GLD": 0.3,
+      "NLR": 0.08650000000000001,
+      "COPX": 0.07719999999999999,
+      "XLU": 0.07719999999999999,
+      "PAVE": 0.056799999999999996,
+      "CIBR": 0.0022
+    },
+    "source": "oracle_autopilot_v1.0.6",
+    "n_pos": 7,
+    "logged_utc": "2026-12-15T17:01:17Z",
+    "valid": true,
+    "weight_encoding": "unrounded_fraction_v1"
   }
 ]
