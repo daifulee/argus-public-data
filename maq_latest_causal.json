@@ -1,5 +1,5 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-14",
  "queue": 4,
  "grade": "3+",
  "base_f63": 5.94,
@@ -21,17 +21,17 @@
    "BROKER_HOLDINGS_NOT_VERIFIED"
   ],
   "missing_inputs": [],
-  "input_date": "2026-12-11",
-  "engine_date": "2026-12-11",
+  "input_date": "2026-12-14",
+  "engine_date": "2026-12-14",
   "freshness_calendar": "XNYS_EXACT_LAST_COMPLETED_SESSION",
   "execution_scope": "SIMULATION_NOT_BROKER_ORDERS"
  },
  "target_weights": {
-  "XLE": 0.5105026451542264,
-  "ITA": 0.024517130205529286,
-  "IWM": 0.017615102570991043,
-  "PAVE": 0.20866164139392002,
-  "XLU": 0.23870348067533328
+  "XLE": 0.4594523806388038,
+  "ITA": 0.022065417184976358,
+  "IWM": 0.01585359231389194,
+  "PAVE": 0.18779547725452803,
+  "XLU": 0.21483313260779996
  },
  "simulated_held": [
   "ITA",
@@ -42,14 +42,14 @@
  ],
  "strong": [
   {
+   "ticker": "COPX",
+   "score": 14.2,
+   "ratio": 2.84
+  },
+  {
    "ticker": "SMH",
    "score": 7.9,
    "ratio": 2.63
-  },
-  {
-   "ticker": "COPX",
-   "score": 12.7,
-   "ratio": 2.54
   },
   {
    "ticker": "SLV",
@@ -89,5 +89,5 @@
  "mode": "live",
  "observation_only": true,
  "capital_permission": false,
- "generated_utc": "2026-12-12T12:34:34+00:00"
+ "generated_utc": "2026-12-15T17:02:34+00:00"
 }
