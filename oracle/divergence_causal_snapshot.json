@@ -1,37 +1,36 @@
 {
   "schema_version": "causal_divergence/1.0",
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-14",
   "current": {
     "prima": "XLE+XLU+PAVE+ITA+IWM",
-    "oracle": "SGOV+GLD+NLR+COPX+XLU+PAVE+CIBR+XLV",
+    "oracle": "SGOV+GLD+NLR+COPX+XLU+PAVE+CIBR",
     "common": "PAVE+XLU",
     "prima_only": "ITA+IWM+XLE",
-    "oracle_only": "CIBR+COPX+GLD+NLR+SGOV+XLV",
-    "jaccard": 0.182,
+    "oracle_only": "CIBR+COPX+GLD+NLR+SGOV",
+    "jaccard": 0.2,
     "material": true
   },
   "prima_target_weights": {
-    "XLE": 0.5105026451542264,
-    "ITA": 0.024517130205529286,
-    "IWM": 0.017615102570991043,
-    "PAVE": 0.20866164139392002,
-    "XLU": 0.23870348067533328
+    "XLE": 0.4594523806388038,
+    "ITA": 0.022065417184976358,
+    "IWM": 0.01585359231389194,
+    "PAVE": 0.18779547725452803,
+    "XLU": 0.21483313260779996
   },
-  "prima_cash_weight": 0.0,
+  "prima_cash_weight": 0.09999999999999998,
   "oracle_weights": {
     "SGOV": 0.4,
     "GLD": 0.3,
     "NLR": 0.08650000000000001,
-    "COPX": 0.07730000000000001,
-    "XLU": 0.0768,
-    "PAVE": 0.0567,
-    "CIBR": 0.0025,
-    "XLV": 0.0002
+    "COPX": 0.07719999999999999,
+    "XLU": 0.07719999999999999,
+    "PAVE": 0.056799999999999996,
+    "CIBR": 0.0022
   },
-  "oracle_cash_weight": 0.0,
+  "oracle_cash_weight": 9.999999999998899e-05,
   "prima_src": "causal_engine_target",
   "prima_engine": "PRIMA2_v0_5_45_CROWN110_CAUSAL_GUARD.py",
-  "oracle_date": "2026-12-11",
+  "oracle_date": "2026-12-14",
   "oracle_src": "shadow_json",
   "readiness": {
     "data_fresh": true,
@@ -44,8 +43,8 @@
       "BROKER_HOLDINGS_NOT_VERIFIED"
     ],
     "missing_inputs": [],
-    "input_date": "2026-12-11",
-    "engine_date": "2026-12-11",
+    "input_date": "2026-12-14",
+    "engine_date": "2026-12-14",
     "freshness_calendar": "XNYS_EXACT_LAST_COMPLETED_SESSION",
     "execution_scope": "SIMULATION_NOT_BROKER_ORDERS"
   },
@@ -56,5 +55,5 @@
     "count": 0,
     "policy": "read_only"
   },
-  "logged_utc": "2026-12-12T12:33:09.756266+00:00"
+  "logged_utc": "2026-12-15T17:01:54.490870+00:00"
 }
