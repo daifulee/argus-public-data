@@ -130,8 +130,11 @@ permissions:
   contents: write
 
 on:
-  schedule:
-    - cron: '45 23 * * 1-5'  # 🆕 v6: 밤 23:45 UTC = 익일 08:45 KST (data update 22:17/23:17 직후, 평일)
+  # ⏸️ 예약 정지 (2026-12-16, Commander 승인) — 이 파일은 argus-briefing 정본(deploy-brief-html.yml)의 구판 사본이다.
+  #   2026-11-20 이후 평일마다 10초 만에 실패: 이 저장소에 requirements-causal.txt 가 없다.
+  #   실제 브리핑 게시는 argus-briefing 정본이 같은 시각에 성공하고 있다. 되살리려면 아래 주석을 풀 것.
+  # schedule:
+  #   - cron: '45 23 * * 1-5'  # 🆕 v6: 밤 23:45 UTC = 익일 08:45 KST (data update 22:17/23:17 직후, 평일)
   workflow_dispatch:       # 수동 실행
 
 jobs:
